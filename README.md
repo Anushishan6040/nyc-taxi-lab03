@@ -30,3 +30,19 @@ Track bundled synthetic fixtures and code; never commit the working cache, crede
 virtual environments, or LMS materials. Dependency installation may require internet;
 the lab data path does not. The separate optional integration script needs a fresh
 `nyc_taxi_lab03_test` database. No real TLC data or full historical archive is required.
+
+## Lab 03 – Final Results
+
+- All four required TODO implementations completed.
+- All 9 unit tests passed.
+- Incremental loading verified for January, February and March 2024.
+- Idempotency and bounded backfill verified.
+- Transaction rollback and failure recovery verified.
+- Corrected January data successfully loaded.
+- Final raw data total: 6 trips.
+- Final fare total: 103.00.
+- Timestamp and composite watermarks verified.
+- CDC INSERT, UPDATE and DELETE operations verified.
+- Final CDC checkpoint: 6.
+- CDC source and target reconciliation: zero differences.
+- Database credentials excluded from version control.
